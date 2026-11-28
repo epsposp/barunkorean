@@ -211,6 +211,23 @@ nav.gnb ul ul a:hover{color:var(--orange-deep);background:var(--orange-tint)}
 @media (prefers-reduced-motion:reduce){.room img{transition:none}}
 .yband{display:flex;align-items:center;gap:14px;margin:30px 0 6px}.yband span{font-family:var(--f-display);font-size:1.35rem;color:#fff;background:var(--orange);border-radius:999px;padding:.25rem 1.1rem}.yband:after{content:"";flex:1;height:2px;background:var(--line)}.yband small{font-size:.85rem;color:var(--ink-soft)}
 .oral{margin:24px 0 26px;background:var(--ink);color:#fff;border-radius:20px;padding:30px;display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center}
+.clsheet{margin-top:40px;padding:28px;border:1px solid var(--line);border-radius:22px;background:#fff}
+.clsheet h3{font-family:var(--f-display);font-size:1.5rem;margin:.2rem 0 .4rem}
+.clsheet>.sub{margin:0 0 6px;color:var(--ink-soft)}
+.cscase{margin-top:26px}
+.cscase h4{margin:0 0 12px;font-size:1.02rem;display:flex;gap:8px;align-items:center}
+.cscase h4 span{background:var(--orange);color:#fff;border-radius:999px;padding:3px 11px;font-size:.8rem}
+.csimgs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}
+.csimgs figure,.csone{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;cursor:zoom-in}
+.csimgs img,.csone img{width:100%;display:block}
+.csimgs figcaption,.csone figcaption{padding:8px 12px;font-size:.85rem;font-weight:700;background:var(--paper);color:var(--ink-soft)}
+.csimgs figure.t figcaption{background:var(--orange-tint);color:var(--orange-deep)}
+.csarr{font-size:1.6rem;color:var(--orange);font-weight:900}
+.csnotes{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.csnotes li{display:flex;gap:10px;align-items:flex-start;background:var(--paper);border-radius:12px;padding:12px 14px;font-size:.9rem;line-height:1.55}
+.csnotes li i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.8rem;margin-top:1px}
+.csnotes b{display:block;color:var(--orange-deep);font-family:'Gowun Dodum',var(--f-body)}
+@media (max-width:640px){.clsheet{padding:18px}.csimgs{grid-template-columns:1fr}.csarr{transform:rotate(90deg);justify-self:center;line-height:1}}
 .clph{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
 .clph figure{margin:0;border-radius:14px;overflow:hidden;background:var(--paper)}
 .clph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
@@ -831,6 +848,35 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
       </ol>
     </div>
     <div class="clph"><figure><img src="img/4a74394ef1.jpg" alt="선생님과 학생이 교재를 보며 1:1로 확인하는 모습" loading="lazy"></figure><figure><img src="img/93d15f635a.jpg" alt="학생이 직접 설명하고 선생님이 짚어 주는 1:1 클리닉" loading="lazy"></figure><figure><img src="img/fc4e1632ff.jpg" alt="시험지를 함께 보며 다시 짚는 1:1 클리닉" loading="lazy"></figure><p>실제 1:1 구두 TEST 클리닉 모습</p></div>
+    <div class="clsheet">
+      <p class="eyebrow">실제 1:1 클리닉지</p>
+      <h3>혼자 푼 시험지에, 선생님이 한 줄씩 직접 짚어 줍니다</h3>
+      <p class="sub">채점으로 끝나지 않습니다. 왜 틀렸는지, 무엇을 먼저 봐야 하는지, 무엇을 외워야 하는지 선생님이 직접 적어 줍니다. <small>(사진을 누르면 크게 볼 수 있어요)</small></p>
+      <div class="cscase">
+        <h4><span>사례 1</span>문제 풀이 첨삭</h4>
+        <div class="csimgs">
+          <figure data-zoom="학생이 혼자 푼 시험지"><img src="img/2cc2fa8357.jpg" alt="학생이 혼자 푼 시험지" loading="lazy"><figcaption>학생이 혼자 푼 시험지</figcaption></figure>
+          <div class="csarr" aria-hidden="true">→</div>
+          <figure class="t" data-zoom="선생님이 짚어 준 시험지"><img src="img/64298c744b.jpg" alt="선생님이 빨간 글씨로 짚어 준 시험지" loading="lazy"><figcaption>선생님이 짚어 준 시험지</figcaption></figure>
+        </div>
+        <ul class="csnotes">
+          <li><i>1</i><div><b>“&lt;보기&gt;가 중요!!”</b>정답의 근거가 어디에 있는지, 문제에서 먼저 봐야 할 곳을 짚어 줍니다.</div></li>
+          <li><i>2</i><div><b>“[D]부터 해결방안!”</b>글의 어느 부분이 질문과 이어지는지, 글의 짜임을 잡아 줍니다.</div></li>
+          <li><i>3</i><div><b>“항상 &lt;보기&gt; BOX 중요!!”</b>한 문제로 끝나지 않고, 다음 시험에도 쓰는 풀이 습관으로 정리해 줍니다.</div></li>
+        </ul>
+      </div>
+      <div class="cscase">
+        <h4><span>사례 2</span>개념 정리 · 암기 점검</h4>
+        <figure class="csone" data-zoom="선생님이 직접 적어 준 클리닉지"><img src="img/697c5f4966.jpg" alt="선생님이 개념과 암기할 내용을 직접 적어 준 클리닉지" loading="lazy"><figcaption>선생님이 직접 적어 준 클리닉지</figcaption></figure>
+        <ul class="csnotes">
+          <li><i>1</i><div><b>“직접 경험한 일 회상”</b>어려운 개념 옆에 뜻을 쉬운 말로 바로 적어 줍니다.</div></li>
+          <li><i>2</i><div><b>“외운 것은 외우자!!”</b>외워야 할 것과 이해할 것을 분명하게 나눠 줍니다.</div></li>
+          <li><i>3</i><div><b>“빈출”</b>시험에 자주 나오는 문제를 따로 표시해 줍니다.</div></li>
+          <li><i>4</i><div><b>“외우면 쉽게 풀린다 ^^”</b>외운 개념이 실제 문제에서 어떻게 쓰이는지 보여 줍니다.</div></li>
+          <li><i>5</i><div><b>“강호한정 / 강호가도”</b>헷갈리기 쉬운 개념을 한 줄로 비교해 정리해 줍니다.</div></li>
+        </ul>
+      </div>
+    </div>
     <div class="grid2">
       <div class="card"><h3>1:1 과외식 클리닉</h3><p class="sub">주중: 수~금 오후 3:30~8:00 중 원하는 시간<br>주말: 주말 수업 앞뒤 시간<br>구두 TEST와 함께, 틀린 문제와 약한 부분을 선생님과 1:1로 다시 봅니다.</p></div>
       <div class="card"><h3>학교별 내신대비반</h3><p class="sub">시험 기간에는 학교별로 따로 반을 열어, 학교 시험 범위와 출제 경향에 맞춰 준비합니다.</p><p style="margin:.6rem 0 0"><a class="more" href="#exam">학교별 시험 분석 보기 +</a></p></div>
