@@ -642,22 +642,6 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
     </div>
     <p class="proofnote"><a href="#honor">실적 자세히 보기 +</a></p>
   </div></section>
-  <section class="blk"><div class="wrap homegrid">
-    <div>
-      <div class="secthead"><h2>학원 소식</h2><a class="more" href="#notice">전체 보기 +</a></div>
-      <ul class="board" style="margin-top:16px">
-        <li><span class="badge">설명회</span><a href="#seminar">2027년 예비중1·2·3 학년별 설명회 안내</a><time>2026.11.27</time></li>
-        <li><span class="badge" style="background:var(--ink)">자료</span><a href="#exam">2026년 1학기 중간고사 학교별 분석 (샛별·서현·수내·양영·장안중)</a><time>2026.05</time></li>
-      </ul>
-    </div>
-    <div class="card" style="background:var(--orange-tint);border-color:transparent">
-      <p class="eyebrow">지금 신청 받는 중</p>
-      <h3>2027년 예비중1·2·3 학년별 설명회</h3>
-      <p class="sub">12월 3일부터 18일까지, 학년별로 여러 번 엽니다.</p>
-      <p style="margin:.8rem 0 0">전화 신청 <b style="font-variant-numeric:tabular-nums">031-709-0085</b></p>
-      <a class="btn btn-main" href="#seminar" style="margin-top:14px">날짜 보기</a>
-    </div>
-  </div></section>
   <section class="blk alt"><div class="wrap">
     <p class="eyebrow">바른중등국어가 다른 점</p>
     <h2>어느 한 분야가 아니라, 국어 전 분야에 강한 학생으로</h2>
@@ -893,18 +877,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
   </div></section>
 </template>
 
-<template id="pg-notice">
-  <section class="blk"><div class="wrap">
-    <p class="eyebrow">공지사항</p>
-    <h2>학원 소식</h2>
-    <div class="tablewrap"><table style="min-width:480px">
-      <thead><tr><th style="width:70px">번호</th><th>제목</th><th style="width:120px">날짜</th></tr></thead>
-      <tbody>
-        <tr><td>2</td><td><span class="badge">설명회</span> <a href="#seminar">2027년 예비중1·2·3 학년별 설명회 안내</a></td><td>2026.11.27</td></tr>
-        <tr><td>1</td><td><a href="#exam">2026년 1학기 중간고사 학교별 분석</a></td><td>2026.05</td></tr>
-      </tbody></table></div>
-  </div></section>
-</template>
+
 
 <template id="pg-seminar">
   <section class="blk"><div class="wrap">
@@ -1015,10 +988,10 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
 <div class="exm" id="exm" hidden role="dialog" aria-modal="true" aria-label="시험 분석"><div class="sheet"><button class="x" type="button" aria-label="닫기">×</button><div id="exbody"></div></div></div>
 <script>
 var MENU=[
- {t:"학원 소개",img:"img/c23eb09b50.jpg",d:"엄바름국어가 만든 중등국어 전문관",items:[["greeting","원장 인사말"],["features","바른중등국어 특징"],["teachers","강사진"],["facility","시설 둘러보기"],["visit","오시는 길"]]},
+ {t:"학원 소개",img:"img/c23eb09b50.jpg",d:"엄바름국어가 만든 중등국어 전문관",items:[["greeting","원장 인사말"],["features","바른중등국어 특징"],["facility","시설 둘러보기"],["visit","오시는 길"]]},
+ {t:"강사진",img:"img/c23eb09b50.jpg",d:"엄바름국어 원장단과 중등부 선생님",items:[["teachers","강사진 소개"]]},
  {t:"설명회",hot:1,img:"img/e695b7bc84.jpg",d:"2027년 예비중1·2·3 학년별 설명회",items:[["seminar","2027년 설명회 안내"]]},
  {t:"시간표",img:"img/bdace9b72d.jpg",d:"학년별 주말 시간표와 수업",items:[["timetable","전체 시간표"],["grade1","중1 시간표·수업"],["grade2","중2 시간표·수업"],["grade3","중3 시간표·수업"],["clinic","1:1 구두 TEST 클리닉"]]},
- {t:"학원 소식",img:"img/e695b7bc84.jpg",d:"바른중등국어 공지사항",items:[["notice","공지사항"]]},
  {t:"명예의 전당",img:"img/bdace9b72d.jpg",d:"아이들이 이룬 것",items:[["honor","100점 명단·고등부 실적"]]},
  {t:"시험 분석",img:"img/9d8d546908.jpg",d:"학교별 내신 시험 분석",items:[["exam","학교별 시험 분석"]]}
 ];
