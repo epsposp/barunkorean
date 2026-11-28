@@ -99,12 +99,20 @@ nav.gnb ul ul a:hover{color:var(--orange-deep);background:var(--orange-tint)}
 .hero2{background:radial-gradient(circle at 78% 30%,#5a2e16 0,#3a1d0e 42%,#2a160c 100%);overflow:hidden}
 .hero2::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px}
 .hgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center}
-.hvis{position:relative;height:340px}
+.hvis{position:relative;height:360px}
 .hbooks{position:absolute;inset:0}
 .hero2 .hbooks img{opacity:1;inset:auto;height:auto;position:absolute;top:14px;width:46%;aspect-ratio:300/424;object-fit:cover;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .hero2 .hbooks img:nth-child(1){left:2%;transform:rotate(-9deg)}
 .hero2 .hbooks img:nth-child(2){left:27%;top:0;transform:rotate(-1deg);z-index:1}
 .hero2 .hbooks img:nth-child(3){left:52%;transform:rotate(8deg);z-index:2}
+.hflow{position:absolute;inset:-10px -40px 0 -20px;display:flex;flex-direction:column;justify-content:center;gap:14px;transform:rotate(-6deg);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.hrow{overflow:visible}
+.htrack{display:flex;gap:14px;width:max-content;animation:hmove 48s linear infinite}
+.hrow.rev .htrack{animation-direction:reverse;animation-duration:56s}
+.hero2 .htrack img{position:static;inset:auto;opacity:1;height:auto;width:118px;aspect-ratio:210/297;object-fit:cover;border-radius:6px;box-shadow:0 10px 22px rgba(0,0,0,.45);display:block;flex:none}
+@keyframes hmove{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 7px))}}
+@media (max-width:860px){.hflow{inset:0 -16px 0 -16px;gap:10px}.htrack{gap:10px}.hero2 .htrack img{width:84px}@keyframes hmove{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 5px))}}}
+@media (prefers-reduced-motion:reduce){.htrack{animation:none}}
 .hstat{position:absolute;left:-6%;bottom:-8px;z-index:3;background:#fff;color:var(--ink);text-decoration:none;border-radius:14px;padding:14px 20px;box-shadow:0 14px 34px rgba(0,0,0,.35);display:flex;flex-direction:column;line-height:1.3}
 .hstat small{font-size:.76rem;color:var(--ink-soft);font-weight:600}
 .hstat b{font-family:var(--f-display);font-size:1.4rem}.hstat b em{font-style:normal;color:var(--orange-deep);font-size:1.9rem}
@@ -583,7 +591,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
       <div class="acts"><a class="btn btn-main" href="tel:0317090085">전화 상담 031-709-0085</a><a class="btn btn-line" href="#seminar" style="color:#fff">2027 예비중1·2·3 설명회</a></div>
       </div>
       <div class="hvis" aria-hidden="true">
-        <div class="hbooks"><img src="img/3d5cb706a5.jpg" alt="예비중1 STEP 01 교재 표지"><img src="img/1424c8e22c.jpg" alt="예비중2 STEP 01 교재 표지"><img src="img/a93701f83f.jpg" alt="예비중3 STEP 01 교재 표지"></div>
+        <div class="hflow"><div class="hrow"><div class="htrack"><img src="img/3d5cb706a5.jpg" alt=""><img src="img/1424c8e22c.jpg" alt=""><img src="img/a93701f83f.jpg" alt=""><img src="img/f4161a1dc9.jpg" alt=""><img src="img/7b2de33488.jpg" alt=""><img src="img/ae57b49eb4.jpg" alt=""><img src="img/fa8af10689.jpg" alt=""><img src="img/d42026c43e.jpg" alt=""><img src="img/05fa0bc3e4.jpg" alt=""><img src="img/3d5cb706a5.jpg" alt=""><img src="img/1424c8e22c.jpg" alt=""><img src="img/a93701f83f.jpg" alt=""><img src="img/f4161a1dc9.jpg" alt=""><img src="img/7b2de33488.jpg" alt=""><img src="img/ae57b49eb4.jpg" alt=""><img src="img/fa8af10689.jpg" alt=""><img src="img/d42026c43e.jpg" alt=""><img src="img/05fa0bc3e4.jpg" alt=""></div></div><div class="hrow rev"><div class="htrack"><img src="img/236e934460.jpg" alt=""><img src="img/cf0d7aa2e9.jpg" alt=""><img src="img/d86d869137.jpg" alt=""><img src="img/62ed7875d4.jpg" alt=""><img src="img/e1307703bf.jpg" alt=""><img src="img/49c7d39b21.jpg" alt=""><img src="img/6573935016.jpg" alt=""><img src="img/e5d38556ff.jpg" alt=""><img src="img/13798482ff.jpg" alt=""><img src="img/236e934460.jpg" alt=""><img src="img/cf0d7aa2e9.jpg" alt=""><img src="img/d86d869137.jpg" alt=""><img src="img/62ed7875d4.jpg" alt=""><img src="img/e1307703bf.jpg" alt=""><img src="img/49c7d39b21.jpg" alt=""><img src="img/6573935016.jpg" alt=""><img src="img/e5d38556ff.jpg" alt=""><img src="img/13798482ff.jpg" alt=""></div></div></div>
         <a class="hstat" href="#honor" tabindex="-1"><small>2026년 학교 시험</small><b>국어 95점 이상 <em>207</em>명</b><span>1학기 중간 · 기말 · 2학기 중간</span></a>
         <span class="hnote">선생님이 직접 만드는 자체 교재</span>
       </div>
