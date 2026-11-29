@@ -71,7 +71,10 @@ nav.gnb ul ul a:hover{color:var(--orange-deep);background:var(--orange-tint)}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;font-size:0;position:relative}
 .burger span,.burger span::before,.burger span::after{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);content:""}
 .burger span{top:21px}.burger span::before{top:-7px;left:0;right:0}.burger span::after{top:7px;left:0;right:0}
-@media (max-width:1040px){nav.gnb,.hcall{display:none}.burger{display:block}}
+.msem{display:none}
+@media (max-width:350px){.msem em{display:none!important}.logo img{height:28px!important}}
+@media (max-width:420px){.logo img{height:32px}.msem{padding:0 8px!important;font-size:.84rem!important;height:38px!important}.burger{margin-left:6px!important}}
+@media (max-width:1040px){nav.gnb,.hcall{display:none}.burger{display:block;margin-left:8px;flex:none}.msem{display:inline-flex;align-items:center;gap:4px;margin-left:auto;flex:none;height:40px;padding:0 10px;border-radius:8px;background:var(--orange-tint);color:var(--orange-deep);font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap}.msem em{font-style:normal;font-size:.66rem;background:var(--orange);color:#fff;border-radius:99px;padding:2px 6px;font-weight:700}}
 
 /* 휴대폰 전체 메뉴 */
 .drawer{position:fixed;inset:0;z-index:40;background:rgba(40,20,10,.45)}
@@ -622,6 +625,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
   <a class="logo" href="#home" aria-label="바른중등국어 첫 화면"><img src="img/817f42cbd0.png" alt="바른중등국어 · 성적 상승의 기준, 바른 중등 국어"></a>
   <nav class="gnb" aria-label="주 메뉴"><ul id="gnb"></ul></nav>
   <div class="hcall">중등부 상담<b>031-709-0085</b></div>
+  <a class="msem" href="#seminar">설명회<em>신청 중</em></a>
   <button class="burger" id="burger" aria-label="전체 메뉴 열기"><span></span></button>
 </div></header>
 
