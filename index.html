@@ -219,6 +219,58 @@ nav.gnb ul ul a:hover{color:var(--orange-deep);background:var(--orange-tint)}
 @media (prefers-reduced-motion:reduce){.room img{transition:none}}
 .yband{display:flex;align-items:center;gap:14px;margin:30px 0 6px}.yband span{font-family:var(--f-display);font-size:1.35rem;color:#fff;background:var(--orange);border-radius:999px;padding:.25rem 1.1rem}.yband:after{content:"";flex:1;height:2px;background:var(--line)}.yband small{font-size:.85rem;color:var(--ink-soft)}
 .oral{margin:24px 0 26px;background:var(--ink);color:#fff;border-radius:20px;padding:30px;display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center}
+.rmap{margin-top:26px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative}
+.rmap:before{content:"";position:absolute;left:4%;right:4%;top:27px;height:4px;border-radius:4px;background:linear-gradient(90deg,#f5c400,#2aa0e6 36%,#e0452b 64%,var(--orange-deep))}
+.rstep{position:relative;padding-top:66px}
+.rdot{position:absolute;top:0;left:50%;transform:translateX(-50%);width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:1.15rem;color:#fff;box-shadow:0 0 0 6px #fff,0 8px 18px rgba(0,0,0,.18)}
+.rstep.y .rdot{background:#f5c400;color:#3a2a00}.rstep.b .rdot{background:#2aa0e6}.rstep.r .rdot{background:#e0452b}.rstep.h .rdot{background:var(--ink)}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;height:100%;box-sizing:border-box}
+.rstep.y .rcard{border-top:5px solid #f5c400}.rstep.b .rcard{border-top:5px solid #2aa0e6}.rstep.r .rcard{border-top:5px solid #e0452b}.rstep.h .rcard{border-top:5px solid var(--ink);background:var(--paper)}
+.rcard small{display:block;font-size:.78rem;font-weight:700;color:var(--ink-soft)}
+.rcard h4{margin:2px 0 8px;font-family:var(--f-display);font-size:1.22rem;line-height:1.3}
+.rcard ul{margin:0;padding:0;list-style:none;font-size:.88rem;line-height:1.55;color:var(--ink-soft)}
+.rcard li{padding-left:14px;position:relative;margin-top:4px}.rcard li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+.rcard .rtag{display:inline-block;margin-top:10px;font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--orange-tint);color:var(--orange-deep)}
+.rkey{display:inline-block;font-family:var(--f-display);font-size:.8rem;letter-spacing:.04em;padding:2px 10px;border-radius:999px;margin-bottom:8px;background:#fff6cc;color:#7a5d00}
+.rstep.b .rkey{background:#e3f3fc;color:#0f6597}.rstep.r .rkey{background:#fde6e1;color:#a52a16}.rstep.h .rkey{background:#efe6df;color:var(--ink)}
+.rstep.cur .rcard{box-shadow:0 0 0 3px var(--orange),0 14px 30px rgba(236,127,55,.22)}
+.rnow{position:absolute;top:-12px;right:14px;font-style:normal;background:var(--orange);color:#fff;font-size:.74rem;font-weight:800;padding:3px 10px;border-radius:999px}
+.rcard{position:relative}
+.rmock{margin-top:18px;border:1px dashed var(--line);border-radius:16px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:#fff}
+.rmock b{font-family:var(--f-display);margin-right:4px}.rmock span{font-size:.9rem;font-weight:700}.rmock i{font-style:normal;color:var(--orange-deep)}.rmock em{font-style:normal;color:var(--orange);font-weight:900}
+.rgrade{margin-top:40px}.rgrade h3{font-family:var(--f-display);font-size:1.35rem;margin:4px 0 0}
+.rcommon{margin-top:18px;background:var(--ink);color:#fff;border-radius:16px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.rcommon b{font-family:var(--f-display);margin-right:6px;color:#ffb98a}
+.rcommon span.big{font-family:var(--f-display);font-size:1.05rem;padding:7px 16px;background:rgba(255,255,255,.14)}
+.rcommon span{background:rgba(255,255,255,.1);border-radius:999px;padding:5px 12px;font-size:.86rem}
+@media (max-width:600px){.rmock{display:grid;gap:7px}.rmock b{margin-bottom:2px}.rmock em{display:none}.rmock span{position:relative;padding-left:16px}.rmock span:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--orange)}}
+@media (max-width:600px){.rcommon{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px}.rcommon b{grid-column:1/-1;text-align:center;margin:0}.rcommon span.big{text-align:center;font-size:.98rem;padding:10px 6px;white-space:nowrap}}
+@media (max-width:860px){.rmap{grid-template-columns:1fr;gap:14px}.rmap:before{left:27px;right:auto;top:10px;bottom:10px;width:4px;height:auto;background:linear-gradient(180deg,#f5c400,#2aa0e6 36%,#e0452b 64%,var(--orange-deep))}.rstep{padding:0 0 0 76px}.rdot{left:0;transform:none;top:6px}}
+.rintro h2{font-size:clamp(1.9rem,4.4vw,2.8rem)}
+.rpromise{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.rpromise div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.rpromise b{display:block;font-family:var(--f-display);font-size:2.1rem;color:var(--orange-deep);line-height:1.1}
+.rpromise span{color:var(--ink-soft);font-weight:600;font-size:.95rem}
+.ryears{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+.ryear{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:16px;padding:24px;min-width:0;display:flex;flex-direction:column}
+.ryear.y{--c:#f5c400;--t:#fff6cc}.ryear.b{--c:#2aa0e6;--t:#e3f3fc}.ryear.r{--c:#e0452b;--t:#fde6e1}.ryear.h{--c:var(--ink);--t:#efe6e0}
+.ryhead{display:flex;align-items:center;gap:12px}.ryhead h3{margin:0;font-size:1.2rem}
+.rybadge{flex:none;width:50px;height:50px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-family:var(--f-display);font-size:1rem}
+.ryear.y .rybadge{color:var(--ink)}
+.ryear .sub{margin:12px 0 0}
+.ryear ul{margin:12px 0 0;padding-left:18px}.ryear li{margin:4px 0;font-size:.95rem}.ryear li::marker{color:var(--c)}
+.rygoal{margin:16px 0 0;padding:12px 14px;background:var(--t);border-radius:10px;font-weight:800;margin-top:auto}
+.ryear ul{margin-bottom:16px}
+.rygoal small{display:block;font-weight:600;font-size:.76rem;color:var(--ink-soft)}
+.rall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.rall .card h3{margin:2px 0 6px;font-size:1.1rem}
+.rcta{margin-top:34px;background:var(--ink);color:#fff;border-radius:18px;padding:28px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.rcta h3{font-family:var(--f-display);font-size:1.4rem;margin:0 0 6px}.rcta p{margin:0;color:#f1e3d8;max-width:46ch}
+.rcta .acts{display:flex;flex-wrap:wrap;gap:10px}.rcta .btn-line{color:#fff;border-color:rgba(255,255,255,.5)}
+.rgoal{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--paper);font-weight:800;font-size:.92rem;line-height:1.35}.rgoal small{display:block;font-weight:600;font-size:.72rem;color:var(--ink-soft)}
+.rcard{display:flex;flex-direction:column}.rcard .rkey{align-self:flex-start}.rstep.h .rgoal{background:#fff}.rcard>small{font-family:var(--f-display);font-size:1.12rem;color:var(--ink);font-weight:400;margin:2px 0 10px;line-height:1.3}.rcard .rgoal{margin-top:auto}.rcard ul{margin-bottom:12px!important}
+.rlink{margin-top:26px}.rlink a{font-weight:800;color:var(--orange-deep)}
+@media (max-width:860px){.rpromise,.ryears,.rall{grid-template-columns:1fr}.rpromise b{font-size:1.7rem}}
 .clsheet{margin-top:40px;padding:28px;border:1px solid var(--line);border-radius:22px;background:#fff}
 .clsheet h3{font-family:var(--f-display);font-size:1.5rem;margin:.2rem 0 .4rem}
 .clsheet>.sub{margin:0 0 6px;color:var(--ink-soft)}
@@ -650,6 +702,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
     </div>
     <p class="proofnote"><a href="#honor">실적 자세히 보기 +</a></p>
   </div></section>
+  <section class="blk"><div class="wrap"><p class="eyebrow">6년 로드맵</p><h2>국어는, 여기서 다 준비합니다</h2><p class="lead">중1 기초부터 엄바름국어 고등부까지, 학년마다 한 단계씩 한 길로 이어집니다.</p><div class="rmap"><div class="rstep y"><div class="rdot">중1</div><div class="rcard"><span class="rkey">기초</span><small>국어 공부의 틀을 잡는 해</small><ul><li>문학·문법·독서 기본 개념 익히기</li><li>중학 필독서 읽고 독서논술</li><li>고등 교과서 독서 시작</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>흔들리지 않는 기본기</p></div></div><div class="rstep b"><div class="rdot">중2</div><div class="rcard"><span class="rkey">확장</span><small>내신과 독해를 함께 잡는 해</small><ul><li>중등 국어 내신 A등급 만들기</li><li>고등 비문학 배경지식 쌓기</li><li>매주 쿼터 모의고사 15문항</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>긴 지문도 읽어 내는 힘</p></div></div><div class="rstep r"><div class="rdot">중3</div><div class="rcard"><span class="rkey">도약</span><small>고등을 준비하는 해</small><ul><li>고등국어 개념 차근차근 익히기</li><li>내신형·수능형 함께 대비</li><li>매주 하프 모의고사 25문항과 피드백</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>고1 첫 시험을 자신 있게</p></div></div><div class="rstep h"><div class="rdot">고등</div><div class="rcard"><span class="rkey">완성</span><small>엄바름국어 고등부</small><ul><li>중등에서 배운 개념 그대로 잇기</li><li>학교별 내신 대비</li><li>실전 모의고사 45문항</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>내신과 수능 완성</p></div></div></div><div class="rmock"><b>단계별로 차근차근</b><span>중1 <i>고등 교과서 독서</i> 시작</span><em>→</em><span>중2 <i>쿼터</i> 15문항</span><em>→</em><span>중3 <i>하프</i> 25문항</span><em>→</em><span>고1 <i>실전</i> 45문항</span></div><div class="rcommon"><b>모든 학년 공통</b><span class="big">1:1 밀착 클리닉</span><span class="big">분당 최고의 강의</span></div><p style="margin-top:22px"><a class="more" href="#roadmap">6년 로드맵 자세히 보기 +</a></p></div></section>
   <section class="blk alt"><div class="wrap">
     <p class="eyebrow">바른중등국어가 다른 점</p>
     <h2>어느 한 분야가 아니라, 국어 전 분야에 강한 학생으로</h2>
@@ -657,7 +710,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
 <div class="point"><div class="n">하나</div><h3>정규수업 + 1:1 구두 TEST 클리닉</h3><p>주말 3시간 정규수업이 끝나면, 1:1 클리닉에서 '구두 TEST'로 배운 내용을 직접 말로 설명하게 해 이해와 암기를 확인합니다.</p></div>
 <div class="point"><div class="n">둘</div><h3>직접 만든 자체 교재</h3><p>전문 강사가 만든 바른국어 교재로, 고등국어까지 이어지게 가르칩니다.</p></div>
 <div class="point"><div class="n">셋</div><h3>레벨별 반 편성</h3><p>레벨테스트로 반을 정하고, 최상위 S반은 원장단이 직접 가르칩니다.</p></div>
-<div class="point"><div class="n">넷</div><h3>모의고사와 독서논술</h3><p>중2·중3은 매주 수능형 모의고사, 중1은 독서논술을 합니다.</p></div>
+<div class="point"><div class="n">넷</div><h3>모의고사와 독서논술</h3><p>중1은 독서논술, 중2는 매주 쿼터 모의고사(15문항), 중3은 매주 하프 모의고사(25문항)를 봅니다.</p></div>
 <div class="point"><div class="n">다섯</div><h3>매주 예습과 검사</h3><p>매주 예습 과제를 내고, 수업 시간에 검사하고 풀이해 줍니다.</p></div></div>
     <p style="margin-top:22px"><a class="more" href="#features">특징 자세히 보기 +</a></p>
   </div></section>
@@ -695,7 +748,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
 <div class="point"><div class="n">하나</div><h3>정규수업 + 1:1 구두 TEST 클리닉</h3><p>주말 3시간 정규수업이 끝나면, 1:1 클리닉에서 '구두 TEST'로 배운 내용을 직접 말로 설명하게 해 이해와 암기를 확인합니다.</p></div>
 <div class="point"><div class="n">둘</div><h3>직접 만든 자체 교재</h3><p>전문 강사가 만든 바른국어 교재로, 고등국어까지 이어지게 가르칩니다.</p></div>
 <div class="point"><div class="n">셋</div><h3>레벨별 반 편성</h3><p>레벨테스트로 반을 정하고, 최상위 S반은 원장단이 직접 가르칩니다.</p></div>
-<div class="point"><div class="n">넷</div><h3>모의고사와 독서논술</h3><p>중2·중3은 매주 수능형 모의고사, 중1은 독서논술을 합니다.</p></div>
+<div class="point"><div class="n">넷</div><h3>모의고사와 독서논술</h3><p>중1은 독서논술, 중2는 매주 쿼터 모의고사(15문항), 중3은 매주 하프 모의고사(25문항)를 봅니다.</p></div>
 <div class="point"><div class="n">다섯</div><h3>매주 예습과 검사</h3><p>매주 예습 과제를 내고, 수업 시간에 검사하고 풀이해 줍니다.</p></div></div>
     <div class="covers">
       <div class="covhead"><p class="eyebrow">바른중등국어 자체 교재</p><h3>매 STEP마다, 선생님들이 직접 만듭니다</h3><p class="sub">학년별 정규 STEP 교재부터 S반 추가과제집, 독서논술 과제집까지. 시중 교재를 그대로 쓰지 않고, 우리 아이들 시험과 실력에 맞춰 새로 엮습니다.</p></div>
@@ -703,11 +756,11 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
       <div class="crow rev"><div class="ctrack"><img src="img/cf0d7aa2e9.jpg" alt="중1 STEP 05 표지" loading="lazy"><img src="img/236e934460.jpg" alt="중2 STEP 04 S반 추가과제집 표지" loading="lazy"><img src="img/6573935016.jpg" alt="중1 STEP 05 S반 추가과제집 표지" loading="lazy"><img src="img/e5d38556ff.jpg" alt="중1 STEP 06 독서논술 과제집 표지" loading="lazy"><img src="img/08aa58a695.jpg" alt="중1 STEP 07 S반 추가과제집 표지" loading="lazy"><img src="img/66cf6021ac.jpg" alt="예비고1 가을학기 시즌1 표지" loading="lazy"><img src="img/b9acc6440b.jpg" alt="예비고1 가을학기 시즌1 추가과제 표지" loading="lazy"><img src="img/649c876a6b.jpg" alt="중1 STEP 08 독서논술 과제집 표지" loading="lazy"><img src="img/1853d5c696.jpg" alt="예비고1 가을학기 시즌2 표지" loading="lazy"><img src="img/d4a3c3421a.jpg" alt="중1 STEP 09 S반 추가과제집 표지" loading="lazy"><img src="img/cf0d7aa2e9.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/236e934460.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/6573935016.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/e5d38556ff.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/08aa58a695.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/66cf6021ac.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/b9acc6440b.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/649c876a6b.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/1853d5c696.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/d4a3c3421a.jpg" alt="" aria-hidden="true" loading="lazy"></div></div>
     </div>
   </div></section>
-  <section class="blk alt"><div class="wrap">
+  <section class="blk"><div class="wrap">
     <h2>한 주는 이렇게 흘러갑니다</h2>
     <div class="grid3">
       <div class="card"><p class="eyebrow">주중</p><h3>예습 과제</h3><p class="sub">매주 내 주는 예습 과제를 미리 풀어 옵니다.</p></div>
-      <div class="card"><p class="eyebrow">주말 3시간</p><h3>정규수업</h3><p class="sub">과제를 검사하고 풀이한 뒤, 문학·문법·독서를 배웁니다. 중2·중3은 수능형 모의고사를 봅니다.</p></div>
+      <div class="card"><p class="eyebrow">주말 3시간</p><h3>정규수업</h3><p class="sub">과제를 검사하고 풀이한 뒤, 문학·문법·독서를 배웁니다. 중2는 쿼터(15문항), 중3은 하프(25문항) 모의고사를 봅니다.</p></div>
       <div class="card"><p class="eyebrow">주중 또는 주말</p><h3>1:1 구두 TEST 클리닉</h3><p class="sub">배운 내용을 학생이 선생님 앞에서 직접 말로 설명합니다. 이해했는지, 외웠는지 1:1로 확인하고 약한 부분을 다시 짚습니다.</p></div>
     </div>
   </div></section>
@@ -812,19 +865,19 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
 <div class="tthead"><h3>2027년 정규 수업 시간표</h3><span class="ttopen">12월 26일(토) · 27일(일) 대개강</span></div><div class="ttg"><div class="tth tcorner">시간</div><div class="tth">토요일</div><div class="tth">일요일</div><div class="ttime">10:00~1:00</div><div class="tday"><span class="tb reg">정규반</span></div><div class="tday"><span class="tb reg">정규반</span></div><div class="ttime">2:00~5:00</div><div class="tday"><span class="tb none" aria-label="수업 없음"></span></div><div class="tday"><span class="tb reg">정규반</span></div><div class="ttime">6:00~9:00</div><div class="tday split"><span class="tb reg">정규반</span><span class="tb sb">S반</span></div><div class="tday"><span class="tb none" aria-label="수업 없음"></span></div></div><div class="ttleg"><span><i class="reg"></i>정규반</span><span><i class="sb"></i>S반(최상위반) · 원장단 직강</span></div>
 <div class="grid2" style="margin-top:36px"><div class="card"><h3>공통 <span style="font-family:var(--f-body);font-size:.85rem;color:var(--ink-soft);font-weight:600">정규반 + S반</span></h3><p class="sub">주말 3시간 정규수업 · 1:1 구두 TEST 클리닉 · 매주 예습 과제와 검사</p></div>
 <div class="card"><h3>S반 <span class="s-badge">원장단 직강</span></h3><p class="sub">최상위반 · 들어가는 방법: 레벨테스트 후 결정</p></div></div>
-<p style="margin-top:22px"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a></p></div></section></template>
+<p class="rlink"><a href="#roadmap">중1에서 고3까지 이어지는 6년 로드맵 보기 →</a></p><p style="margin-top:22px"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a></p></div></section></template>
 <template id="pg-grade2"><section class="blk"><div class="wrap">
-<p class="eyebrow">중2 과정</p><h2>문학 + 문법 + 독서</h2><p class="lead">고등 교과서 독서와 고등 수준 비문학 독해를 연습합니다. 매주 수능형 모의고사를 봅니다.</p>
+<p class="eyebrow">중2 과정</p><h2>문학 + 문법 + 독서</h2><p class="lead">고등 비문학 배경지식을 쌓고, 매주 쿼터 모의고사(15문항)를 봅니다.</p>
 <div class="tthead"><h3>2027년 정규 수업 시간표</h3><span class="ttopen">12월 26일(토) · 27일(일) 대개강</span></div><div class="ttg"><div class="tth tcorner">시간</div><div class="tth">토요일</div><div class="tth">일요일</div><div class="ttime">10:00~1:00</div><div class="tday split"><span class="tb reg">정규반</span><span class="tb sb">S반</span></div><div class="tday"><span class="tb reg">정규반</span></div><div class="ttime">2:00~5:00</div><div class="tday"><span class="tb reg">정규반</span></div><div class="tday"><span class="tb none" aria-label="수업 없음"></span></div><div class="ttime">6:00~9:00</div><div class="tday"><span class="tb reg">정규반</span></div><div class="tday"><span class="tb reg">정규반</span></div></div><div class="ttleg"><span><i class="reg"></i>정규반</span><span><i class="sb"></i>S반(최상위반) · 원장단 직강</span></div>
 <div class="grid2" style="margin-top:36px"><div class="card"><h3>공통 <span style="font-family:var(--f-body);font-size:.85rem;color:var(--ink-soft);font-weight:600">정규반 + S반</span></h3><p class="sub">주말 3시간 정규수업 · 1:1 구두 TEST 클리닉 · 매주 예습 과제와 검사</p></div>
 <div class="card"><h3>S반 <span class="s-badge">원장단 직강</span></h3><p class="sub">최상위반 · 들어가는 방법: 레벨테스트 후 결정</p></div></div>
-<p style="margin-top:22px"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a></p></div></section></template>
+<p class="rlink"><a href="#roadmap">중2에서 고3까지 이어지는 6년 로드맵 보기 →</a></p><p style="margin-top:22px"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a></p></div></section></template>
 <template id="pg-grade3"><section class="blk"><div class="wrap">
-<p class="eyebrow">중3 과정</p><h2>수능형 국어 + 내신형 국어</h2><p class="lead">고등국어 개념부터 차근차근 시작하고, 매주 하프 모의고사와 피드백을 받습니다.</p>
+<p class="eyebrow">중3 과정</p><h2>수능형 국어 + 내신형 국어</h2><p class="lead">고등국어 개념부터 차근차근 시작하고, 매주 하프 모의고사(25문항)와 피드백을 받습니다.</p>
 <div class="tthead"><h3>2027년 정규 수업 시간표</h3><span class="ttopen">12월 26일(토) · 27일(일) 대개강</span></div><div class="ttg"><div class="tth tcorner">시간</div><div class="tth">토요일</div><div class="tth">일요일</div><div class="ttime">10:00~1:00</div><div class="tday"><span class="tb reg">정규반</span></div><div class="tday"><span class="tb reg">정규반</span></div><div class="ttime">2:00~5:00</div><div class="tday"><span class="tb reg">정규반</span></div><div class="tday"><span class="tb reg">정규반</span></div><div class="ttime">6:00~9:00</div><div class="tday split"><span class="tb reg">정규반</span><span class="tb sb">S반</span></div><div class="tday split"><span class="tb reg">정규반</span><span class="tb sb">S반</span></div></div><div class="ttleg"><span><i class="reg"></i>정규반</span><span><i class="sb"></i>S반(최상위반) · 원장단 직강</span></div>
 <div class="grid2" style="margin-top:36px"><div class="card"><h3>공통 <span style="font-family:var(--f-body);font-size:.85rem;color:var(--ink-soft);font-weight:600">정규반 + S반</span></h3><p class="sub">주말 3시간 정규수업 · 1:1 구두 TEST 클리닉 · 매주 예습 과제와 검사</p></div>
 <div class="card"><h3>S반 <span class="s-badge">원장단 직강</span></h3><p class="sub">최상위반 · 들어가는 방법: 중2 국어 A등급 + 고등 모의고사 형태 레벨테스트</p></div></div>
-<div class="bookpv"><p class="eyebrow">중3 교재 미리보기</p><h3>바른국어 STEP 01 · S반</h3><p class="sub">문학·문법·독서를 한 강에 함께 묶은 자체 교재입니다. 쪽을 누르면 크게 볼 수 있습니다.</p><div class="bkgrid"><button type="button" class="bk" data-zoom="중3 STEP 01 · 1강 표지 문학 · 문법 · 독서"><img src="img/e83a07bc30.jpg" alt="중3 STEP 01 교재 1강 표지 문학 · 문법 · 독서 쪽" loading="lazy"><span>1강 표지</span><small>문학 · 문법 · 독서</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 문학 개념 정리"><img src="img/c9681072ce.jpg" alt="중3 STEP 01 교재 문학 개념 정리 쪽" loading="lazy"><span>문학</span><small>개념 정리</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 문학 문제로 확인"><img src="img/5d94f57707.jpg" alt="중3 STEP 01 교재 문학 문제로 확인 쪽" loading="lazy"><span>문학</span><small>문제로 확인</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 문법 자음 체계"><img src="img/62c89639e4.jpg" alt="중3 STEP 01 교재 문법 자음 체계 쪽" loading="lazy"><span>문법</span><small>자음 체계</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 독서 지문 읽기"><img src="img/95857e1574.jpg" alt="중3 STEP 01 교재 독서 지문 읽기 쪽" loading="lazy"><span>독서</span><small>지문 읽기</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 독서 구조 정리"><img src="img/fd2b7a72c2.jpg" alt="중3 STEP 01 교재 독서 구조 정리 쪽" loading="lazy"><span>독서</span><small>구조 정리</small></button></div></div><p style="margin-top:22px"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a></p></div></section></template>
+<div class="bookpv"><p class="eyebrow">중3 교재 미리보기</p><h3>바른국어 STEP 01 · S반</h3><p class="sub">문학·문법·독서를 한 강에 함께 묶은 자체 교재입니다. 쪽을 누르면 크게 볼 수 있습니다.</p><div class="bkgrid"><button type="button" class="bk" data-zoom="중3 STEP 01 · 1강 표지 문학 · 문법 · 독서"><img src="img/e83a07bc30.jpg" alt="중3 STEP 01 교재 1강 표지 문학 · 문법 · 독서 쪽" loading="lazy"><span>1강 표지</span><small>문학 · 문법 · 독서</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 문학 개념 정리"><img src="img/c9681072ce.jpg" alt="중3 STEP 01 교재 문학 개념 정리 쪽" loading="lazy"><span>문학</span><small>개념 정리</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 문학 문제로 확인"><img src="img/5d94f57707.jpg" alt="중3 STEP 01 교재 문학 문제로 확인 쪽" loading="lazy"><span>문학</span><small>문제로 확인</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 문법 자음 체계"><img src="img/62c89639e4.jpg" alt="중3 STEP 01 교재 문법 자음 체계 쪽" loading="lazy"><span>문법</span><small>자음 체계</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 독서 지문 읽기"><img src="img/95857e1574.jpg" alt="중3 STEP 01 교재 독서 지문 읽기 쪽" loading="lazy"><span>독서</span><small>지문 읽기</small></button><button type="button" class="bk" data-zoom="중3 STEP 01 · 독서 구조 정리"><img src="img/fd2b7a72c2.jpg" alt="중3 STEP 01 교재 독서 구조 정리 쪽" loading="lazy"><span>독서</span><small>구조 정리</small></button></div></div><p class="rlink"><a href="#roadmap">중3에서 고3까지 이어지는 6년 로드맵 보기 →</a></p><p style="margin-top:22px"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a></p></div></section></template>
 
 <template id="pg-clinic">
   <section class="blk"><div class="wrap">
@@ -874,6 +927,37 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
       <div class="card"><h3>학교별 내신대비반</h3><p class="sub">시험 기간에는 학교별로 따로 반을 열어, 학교 시험 범위와 출제 경향에 맞춰 준비합니다.</p><p style="margin:.6rem 0 0"><a class="more" href="#exam">학교별 시험 분석 보기 +</a></p></div>
     </div>
   </div></section>
+</template>
+
+<template id="pg-roadmap">
+  <section class="blk rintro"><div class="wrap">
+  <p class="eyebrow">바른중등국어 + 엄바름국어 고등부</p>
+  <h2>국어는, 여기서 다 준비합니다</h2>
+  <p class="lead">내신부터 수능, 서술형까지 국어에 필요한 모든 것을 준비합니다. 중1 첫 수업부터 고3까지, 엄바름국어의 한 가지 개념 체계로 6년을 이어 갑니다.</p>
+  <div class="rpromise"><div><b>6년</b><span>중1부터 고3까지 한 곳에서</span></div><div><b>20명+</b><span>엄바름국어 강사진</span></div><div><b>17년</b><span>분당 엄바름국어 노하우</span></div></div>
+</div></section>
+<section class="blk alt"><div class="wrap">
+  <p class="eyebrow">한눈에 보는 6년</p>
+  <h2>학년마다 한 단계씩, 고등까지 한 길로</h2>
+  <p class="lead">할 일과 목표가 학년마다 정해져 있어, 지금 무엇을 해야 하는지 분명합니다.</p>
+  <div class="rmap"><div class="rstep y"><div class="rdot">중1</div><div class="rcard"><span class="rkey">기초</span><small>국어 공부의 틀을 잡는 해</small><ul><li>문학·문법·독서 기본 개념 익히기</li><li>중학 필독서 읽고 독서논술</li><li>고등 교과서 독서 시작</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>흔들리지 않는 기본기</p></div></div><div class="rstep b"><div class="rdot">중2</div><div class="rcard"><span class="rkey">확장</span><small>내신과 독해를 함께 잡는 해</small><ul><li>중등 국어 내신 A등급 만들기</li><li>고등 비문학 배경지식 쌓기</li><li>매주 쿼터 모의고사 15문항</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>긴 지문도 읽어 내는 힘</p></div></div><div class="rstep r"><div class="rdot">중3</div><div class="rcard"><span class="rkey">도약</span><small>고등을 준비하는 해</small><ul><li>고등국어 개념 차근차근 익히기</li><li>내신형·수능형 함께 대비</li><li>매주 하프 모의고사 25문항과 피드백</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>고1 첫 시험을 자신 있게</p></div></div><div class="rstep h"><div class="rdot">고등</div><div class="rcard"><span class="rkey">완성</span><small>엄바름국어 고등부</small><ul><li>중등에서 배운 개념 그대로 잇기</li><li>학교별 내신 대비</li><li>실전 모의고사 45문항</li></ul><p class="rgoal"><small>이 학년이 끝나면</small>내신과 수능 완성</p></div></div></div><div class="rmock"><b>단계별로 차근차근</b><span>중1 <i>고등 교과서 독서</i> 시작</span><em>→</em><span>중2 <i>쿼터</i> 15문항</span><em>→</em><span>중3 <i>하프</i> 25문항</span><em>→</em><span>고1 <i>실전</i> 45문항</span></div><div class="rcommon"><b>모든 학년 공통</b><span class="big">1:1 밀착 클리닉</span><span class="big">분당 최고의 강의</span></div>
+</div></section>
+<section class="blk"><div class="wrap">
+  <p class="eyebrow">국어의 모든 영역</p>
+  <h2>국어 공부에 필요한 것, 빠짐없이</h2>
+  <p class="lead">영역마다 학원을 따로 찾을 필요 없이, 한 커리큘럼 안에서 함께 배웁니다.</p>
+  <div class="rall"><div class="card"><p class="eyebrow">내신</p><h3>학교별 시험 분석</h3><p class="sub">분당 중학교별 출제 경향을 분석해 학교 시험에 맞춰 대비합니다.</p></div><div class="card"><p class="eyebrow">문학</p><h3>작품 보는 눈</h3><p class="sub">시와 소설을 읽는 개념어를 익혀, 처음 보는 작품도 스스로 풀어 냅니다.</p></div><div class="card"><p class="eyebrow">문법</p><h3>중등에서 고등까지</h3><p class="sub">중학 문법을 고등 문법과 한 줄로 이어 배웁니다.</p></div><div class="card"><p class="eyebrow">독서</p><h3>지문 읽는 법</h3><p class="sub">지문의 짜임을 잡아 읽는 법을 배워, 긴 글도 정확히 읽습니다.</p></div><div class="card"><p class="eyebrow">서술형</p><h3>생각을 글로</h3><p class="sub">읽은 내용을 정리해 내 말로 쓰는 힘을 기릅니다.</p></div><div class="card"><p class="eyebrow">교재</p><h3>자체 STEP 교재</h3><p class="sub">매 STEP마다 선생님들이 직접 만든 교재로 배웁니다.</p></div></div>
+</div></section>
+<section class="blk alt"><div class="wrap">
+  <p class="eyebrow">왜 한 곳에서 이어야 할까요</p>
+  <h2>학원을 옮길 때마다, 국어는 처음부터 다시 시작됩니다</h2>
+  <div class="grid3">
+    <div class="card"><h3>같은 개념어, 같은 풀이법</h3><p class="sub">선생님마다 다른 용어와 풀이법에 다시 적응할 필요가 없습니다. 중1에 배운 개념이 고3 수능까지 그대로 쓰입니다.</p></div>
+    <div class="card"><h3>아이를 아는 선생님</h3><p class="sub">매주 쌓인 기록으로 어디가 약하고 어떻게 공부하는 아이인지 알고 가르칩니다.</p></div>
+    <div class="card"><h3>고등까지 내다본 순서</h3><p class="sub">중학교 내신에서 멈추지 않고, 고등 내신과 수능을 목표로 6년의 순서를 짰습니다.</p></div>
+  </div>
+  <div class="rcta"><div><h3>지금 우리 아이는 어디쯤일까요?</h3><p>레벨테스트로 지금 실력을 확인하고, 6년 계획 중 어디서 시작하면 좋을지 상담해 드립니다.</p></div><div class="acts"><a class="btn btn-main" href="tel:0317090085">레벨테스트 전화 문의 031-709-0085</a><a class="btn btn-line" href="#seminar">2027 설명회 안내</a></div></div>
+</div></section>
 </template>
 
 <template id="pg-timetable">
@@ -998,6 +1082,7 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
 var MENU=[
  {t:"학원 소개",img:"img/c23eb09b50.jpg",d:"엄바름국어가 만든 중등국어 전문관",items:[["greeting","원장 인사말"],["features","바른중등국어 특징"],["facility","시설 둘러보기"],["visit","오시는 길"]]},
  {t:"강사진",img:"img/c23eb09b50.jpg",d:"엄바름국어 원장단과 중등부 선생님",items:[["teachers","강사진 소개"]]},
+ {t:"6년 로드맵",img:"img/bdace9b72d.jpg",d:"중1부터 고3까지 이어지는 바른중등국어 6년 과정",items:[["roadmap","6년 로드맵"]]},
  {t:"설명회",hot:1,img:"img/e695b7bc84.jpg",d:"2027년 예비중1·2·3 학년별 설명회",items:[["seminar","2027년 설명회 안내"]]},
  {t:"시간표",img:"img/bdace9b72d.jpg",d:"학년별 주말 시간표와 수업",items:[["timetable","전체 시간표"],["grade1","중1 시간표·수업"],["grade2","중2 시간표·수업"],["grade3","중3 시간표·수업"],["clinic","1:1 구두 TEST 클리닉"]]},
  {t:"명예의 전당",img:"img/bdace9b72d.jpg",d:"아이들이 이룬 것",items:[["honor","100점 명단·고등부 실적"]]},
@@ -1017,7 +1102,7 @@ function show(){
   var tpl=document.getElementById('pg-'+id); if(!tpl){id='home';tpl=document.getElementById('pg-home')}
   var f=find(id),html='';
   if(f){
-    html+='<div class="pagehead"><img src="'+f.m.img+'" alt=""><div class="wrap"><div class="crumb">처음 화면 › '+f.m.t+' › '+f.label+'</div><h1>'+f.m.t+'</h1><p>'+f.m.d+'</p></div></div>';
+    html+='<div class="pagehead"><img src="'+f.m.img+'" alt=""><div class="wrap"><div class="crumb">처음 화면 › '+f.m.t+(f.label!==f.m.t?' › '+f.label:'')+'</div><h1>'+f.m.t+'</h1><p>'+f.m.d+'</p></div></div>';
     if(f.m.items.length>1) html+='<div class="subnav"><div class="wrap">'+f.m.items.map(function(x){return '<a href="#'+x[0]+'" class="'+(x[0]===id?'on':'')+'">'+x[1]+'</a>'}).join('')+'</div></div>';
   }
   view.innerHTML=html+tpl.innerHTML;
