@@ -73,8 +73,8 @@ nav.gnb ul ul a:hover{color:var(--orange-deep);background:var(--orange-tint)}
 .burger span{top:21px}.burger span::before{top:-7px;left:0;right:0}.burger span::after{top:7px;left:0;right:0}
 .msem{display:none}
 @media (max-width:350px){.msem em{display:none!important}.logo img{height:28px!important}}
-@media (max-width:420px){.logo img{height:32px}.msem{padding:0 8px!important;font-size:.84rem!important;height:38px!important}.burger{margin-left:6px!important}}
-@media (max-width:1040px){nav.gnb,.hcall{display:none}.burger{display:block;margin-left:8px;flex:none}.msem{display:inline-flex;align-items:center;gap:4px;margin-left:auto;flex:none;height:40px;padding:0 10px;border-radius:8px;background:var(--orange-tint);color:var(--orange-deep);font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap}.msem em{font-style:normal;font-size:.66rem;background:var(--orange);color:#fff;border-radius:99px;padding:2px 6px;font-weight:700}}
+@media (max-width:420px){.logo img{height:32px}.msem{padding:0 8px!important;font-size:.84rem!important;height:38px!important}}
+@media (max-width:1040px){nav.gnb,.hcall{display:none}.burger{display:block;margin-left:auto;flex:none}.msem{display:inline-flex;align-items:center;gap:4px;margin-left:auto;flex:none;height:40px;padding:0 10px;border-radius:8px;background:var(--orange-tint);color:var(--orange-deep);font-weight:800;font-size:.9rem;text-decoration:none;white-space:nowrap}.msem em{font-style:normal;font-size:.66rem;background:var(--orange);color:#fff;border-radius:99px;padding:2px 6px;font-weight:700}}
 
 /* 휴대폰 전체 메뉴 */
 .drawer{position:fixed;inset:0;z-index:40;background:rgba(40,20,10,.45)}
@@ -609,6 +609,17 @@ footer nav a{color:#e9dcd3;text-decoration:none;margin-right:14px}
 .pop .umbody img{width:220px;max-width:100%;display:block}
 .pop .umbody h3{font-size:1.3rem}
 .pop .cta.um-cta{background:#e8392b}
+.openbar{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;padding:7px 16px;font-size:.95rem;line-height:1.3}
+.openbar .ob1{color:#ffb98a;font-weight:700}.openbar b{font-family:var(--f-display);font-weight:400;font-size:1.08rem}
+.openbar em{font-style:normal;background:var(--orange);border-radius:999px;padding:1px 12px;font-family:var(--f-display);font-size:1rem}
+.openbar .ob2{color:#f1e3d8;font-size:.86rem;text-decoration:underline;text-underline-offset:3px}
+.hopen{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:6px 0 0;padding:12px 20px;border:2px solid var(--orange);border-radius:14px;background:rgba(236,127,55,.14);color:#fff;text-decoration:none}
+.hopen small{width:100%;color:#ffb98a;font-weight:700;font-size:.85rem}
+.hopen b{font-family:var(--f-display);font-weight:400;font-size:1.5rem}
+.hopen em{font-style:normal;font-family:var(--f-display);font-size:1.3rem;background:var(--orange);border-radius:999px;padding:2px 14px}
+@media (max-width:600px){.openbar{gap:6px;font-size:.84rem;padding:6px 10px}.openbar .ob1{display:none}.openbar b{font-size:.98rem}.openbar em{font-size:.9rem;padding:0 9px}.openbar .ob2{font-size:.78rem}.hopen{padding:9px 12px;gap:4px 8px}.hopen b{font-size:1.08rem;white-space:nowrap}.hopen em{font-size:.95rem;padding:1px 10px}}
+@media (max-width:350px){.openbar .ob2{display:none}}
+
 .pop .box.tt{width:min(560px,100%)}
 .tphead{background:var(--ink);color:#fff;padding:20px 22px 18px;text-align:center}
 .tphead p{margin:0;color:#ffb98a;font-weight:700;font-size:.9rem}
@@ -643,7 +654,7 @@ i.r{background:#fde3cf;color:#b4531a} i.s{background:#ffc53d;color:#4a2a12} i.n{
 <body>
 
 
-<header class="top"><div class="wrap">
+<header class="top"><a class="openbar" href="#timetable"><span class="ob1">2027 주말 정규반</span><b>12월 26일(토) · 27일(일)</b><em>대개강</em><span class="ob2">시간표 보기 →</span></a><div class="wrap">
   <a class="logo" href="#home" aria-label="바른중등국어 첫 화면"><img src="img/817f42cbd0.png" alt="바른중등국어 · 성적 상승의 기준, 바른 중등 국어"></a>
   <nav class="gnb" aria-label="주 메뉴"><ul id="gnb"></ul></nav>
   <div class="hcall">중등부 상담<b>031-709-0085</b></div>
@@ -666,6 +677,7 @@ i.r{background:#fde3cf;color:#b4531a} i.s{background:#ffc53d;color:#4a2a12} i.n{
       <span class="tag">엄바름국어가 만든 중등국어 전문관</span>
       <h1>학원의 전문성 + <em>과외식 1:1 밀착 클리닉</em></h1>
       <p>분당 17년 노하우가 담긴 열정적 강의와 꼼꼼한 학생관리로 반드시 성적을 향상시키겠습니다.</p>
+      <a class="hopen" href="#timetable"><small>2027 주말 정규반</small><b>12월 26일(토) · 27일(일)</b><em>대개강</em></a>
       <div class="acts"><a class="btn btn-main" href="tel:0317090085">전화 상담 031-709-0085</a><a class="btn btn-line" href="#timetable" style="color:#fff">12/26 대개강 시간표</a></div>
       </div>
       <div class="hvis" aria-hidden="true">
@@ -1111,14 +1123,14 @@ var MENU=[
  {t:"강사진",img:"img/c23eb09b50.jpg",d:"엄바름국어 원장단과 중등부 선생님",items:[["teachers","강사진 소개"]]},
  {t:"6년 로드맵",img:"img/bdace9b72d.jpg",d:"중1부터 고3까지 이어지는 바른중등국어 6년 과정",items:[["roadmap","중고등 6년 로드맵"]]},
  {t:"설명회",img:"img/e695b7bc84.jpg",d:"2027년 예비중1·2·3 학년별 설명회",items:[["seminar","2027년 설명회 안내"]]},
- {t:"시간표",img:"img/bdace9b72d.jpg",d:"학년별 주말 시간표와 수업",items:[["timetable","전체 시간표"],["grade1","중1 시간표·수업"],["grade2","중2 시간표·수업"],["grade3","중3 시간표·수업"],["clinic","1:1 밀착 클리닉"]]},
+ {t:"시간표",hot:"12/26 개강",img:"img/bdace9b72d.jpg",d:"학년별 주말 시간표와 수업",items:[["timetable","전체 시간표"],["grade1","중1 시간표·수업"],["grade2","중2 시간표·수업"],["grade3","중3 시간표·수업"],["clinic","1:1 밀착 클리닉"]]},
  {t:"명예의 전당",img:"img/bdace9b72d.jpg",d:"아이들이 이룬 것",items:[["honor","100점 명단·고등부 실적"]]},
  {t:"시험 분석",img:"img/9d8d546908.jpg",d:"학교별 내신 시험 분석",items:[["exam","학교별 시험 분석"]]}
 ];
 var gnb=document.getElementById('gnb'),dl=document.getElementById('drawerList');
 MENU.forEach(function(m,i){
   var li=document.createElement('li');
-  li.innerHTML='<a href="#'+m.items[0][0]+'" data-top="'+i+'"'+(m.hot?' class="hot"':'')+'>'+m.t+(m.hot?'<em class="hotdot">신청 중</em>':'')+'</a>'+(m.items.length>1?'<ul>'+m.items.map(function(x){return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'}).join('')+'</ul>':'');
+  li.innerHTML='<a href="#'+m.items[0][0]+'" data-top="'+i+'"'+(m.hot?' class="hot"':'')+'>'+m.t+(m.hot?'<em class="hotdot">'+m.hot+'</em>':'')+'</a>'+(m.items.length>1?'<ul>'+m.items.map(function(x){return '<li><a href="#'+x[0]+'">'+x[1]+'</a></li>'}).join('')+'</ul>':'');
   gnb.appendChild(li);
   dl.insertAdjacentHTML('beforeend','<h4'+(m.hot?' style="color:var(--orange-deep)"':'')+'>'+m.t+'</h4>'+m.items.map(function(x){return '<a href="#'+x[0]+'">'+x[1]+'</a>'}).join(''));
 });
